@@ -27,7 +27,7 @@ dependencies:
   app_links: ^7.0.0
   app_settings: ^7.0.0
   mqtt_client: ^10.5.0
-  mqtt5_client: ^4.5.1
+  mqtt5_client: ^4.17.1
 
 dev_dependencies:
   flutter_test:
